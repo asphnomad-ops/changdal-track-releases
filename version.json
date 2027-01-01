@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.28/changdal-track-v1.0.28.apk",
-  "notes": "배민 도움요청·지연안내·배차취소 팝업의 픽업 오기록 수정, 지도 탭 ● 기록 중 ↔ ▶ 자리 교체(▶는 개별동선보기에서만)",
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.29/changdal-track-v1.0.29.apk",
+  "notes": "쿠팡 2건 동시 픽업 감지(0USG4K·1Y7AV8), 내역 탭 상단 고정+배달 내역만 내부 스크롤, 지도 구간 색상 10색",
   "updatedAt": "2027-01-01"
 }
