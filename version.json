@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "1.0.35",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.35/changdal-track-v1.0.35.apk",
-  "notes": "새 구간 시작 시 진행 중 주문·배차 금액 유지, 쿠팡 묶음 배차(N건 픽업 완료)도 실제 화면 전환에서만 픽업 확정 — 스크롤로 버튼이 가려질 때 생기던 픽업 오감지 차단",
+  "versionCode": 37,
+  "versionName": "1.0.36",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.36/changdal-track-v1.0.36.apk",
+  "notes": "설정 → 창달판 연동 설정에 전송 항목 5종 토글(경로·시간·매출·건수·거리, 기본 모두 ON) — 선택한 항목만 창달판으로 전송하고 빠진 항목은 기존 값 보존 · 내역 탭 요약 카드 텍스트 넘침 수정",
   "updatedAt": "2027-01-01"
 }
