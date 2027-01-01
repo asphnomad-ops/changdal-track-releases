@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.32",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.32/changdal-track-v1.0.32.apk",
-  "notes": "감지 로그 원문 5일 자동 삭제, 내역 탭 플랫폼 필터 칩(전체·배민·쿠팡), 지도 구간 칩 '전체' 고정 + 1·2·3… 스크롤",
+  "versionCode": 34,
+  "versionName": "1.0.33",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.33/changdal-track-v1.0.33.apk",
+  "notes": "자동 업데이트 확인 1시간마다(복귀 시에도), 상단 '업데이트' 배지(다크 티타늄 프로스트·깜빡임), 배지 탭으로 업데이트",
   "updatedAt": "2027-01-01"
 }
