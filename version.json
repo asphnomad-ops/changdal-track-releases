@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.30",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.30/changdal-track-v1.0.30.apk",
-  "notes": "운행 중에도 내역 길게 눌러 수정·삭제, 길게 누른 팝업에 [＋ 아래에 배달건 추가](수동입력·노란 배지)",
+  "versionCode": 32,
+  "versionName": "1.0.31",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.31/changdal-track-v1.0.31.apk",
+  "notes": "감지 로그 원문 5일 자동 삭제, 내역 탭 배달 내역 헤더 오른쪽 플랫폼 필터 칩(전체·배민·쿠팡)",
   "updatedAt": "2027-01-01"
 }
