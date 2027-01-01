@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.26/changdal-track-v1.0.26.apk",
-  "notes": "내역 길게 눌러 수정·삭제, 행 공간 확보, 앱 내 업데이트 기능 추가",
-  "updatedAt": "2026-12-31"
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.27/changdal-track-v1.0.27.apk",
+  "notes": "쿠팡 수정: 배정 취소 팝업 감지, 반쪽 스냅샷 픽업 오감지 차단, 완료 팝업 금액 덮어쓰기(배차 금액 최신 우선)",
+  "updatedAt": "2027-01-01"
 }
