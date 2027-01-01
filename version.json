@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "1.0.33",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.33/changdal-track-v1.0.33.apk",
-  "notes": "자동 업데이트 확인 1시간마다(복귀 시에도), 상단 '업데이트' 배지(다크 티타늄 프로스트·깜빡임), 배지 탭으로 업데이트",
+  "versionCode": 35,
+  "versionName": "1.0.34",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.34/changdal-track-v1.0.34.apk",
+  "notes": "핀 탭 지도에도 현재 위치 점 표시, 쿠팡 단건 픽업은 실제 화면 전환(고객님께 배달중·다른 주문·배달목록 완료)에서만 확정 — 스크롤로 '밀어서 픽업 완료'가 가려질 때 생기던 픽업 오감지 차단",
   "updatedAt": "2027-01-01"
 }
