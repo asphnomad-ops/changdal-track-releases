@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.43",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.43/changdal-track-v1.0.43.apk",
-  "sha256": "567188ab3879e896418a16dad75a273b58828093e83f080c60f4bad15ef24daf",
-  "notes": "시·도 이름으로 시작하는 가게 이름(서울김밥 방이시장점) 누락 핫픽스 + 화면 로그 보관 3,000행",
+  "versionCode": 45,
+  "versionName": "1.0.44",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.44/changdal-track-v1.0.44.apk",
+  "sha256": "90846fa9e610b65631457649ed452b28f8d9af839c543224a0374d77497d19fe",
+  "notes": "교촌치킨 잠실1호점 누락 핫픽스 + 보정 기록·환경 헤더·진단 메모·크래시 기록",
   "updatedAt": "2027-01-02"
 }
