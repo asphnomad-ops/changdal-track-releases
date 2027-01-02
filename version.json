@@ -1,7 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "1.0.36",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.36/changdal-track-v1.0.36.apk",
-  "notes": "설정 → 창달판 연동 설정에 전송 항목 5종 토글(경로·시간·매출·건수·거리, 기본 모두 ON) — 선택한 항목만 창달판으로 전송하고 빠진 항목은 기존 값 보존 · 내역 탭 요약 카드 텍스트 넘침 수정",
-  "updatedAt": "2027-01-01"
+  "versionCode": 38,
+  "versionName": "1.0.37",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.37/changdal-track-v1.0.37.apk",
+  "sha256": "f64a65935412c37cb556a87ff86e6ad35dfa1adbbd35201c2b6369de991ab2ba",
+  "notes": "쿠팡 연속 픽업 확정 지연 수정 — 밀어서 픽업 완료 직후 다음 주문의 픽업 카드가 뜨면 이전 주문의 픽업을 즉시 기록(스크롤·전체 배달목록·취소 확인 팝업에서는 확정하지 않음)",
+  "updatedAt": "2027-01-02"
 }
