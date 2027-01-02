@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.46",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.46/changdal-track-v1.0.46.apk",
+  "versionCode": 48,
+  "versionName": "1.0.47",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.47/changdal-track-v1.0.47.apk",
   "size": 43679579,
-  "sha256": "ab764d077382e2ca315af62f41eacac904c45b6fd03e509601b65b352b626cee",
-  "notes": "지도 배달 번호 마커 표시·숨김 토글 — 기록잠금 옆 원형 핀 아이콘",
+  "sha256": "5d8b36965493ba2f3e6ba151faa3a05a2ea4ccb20d98d6047a98e82c0b4fd242",
+  "notes": "내역 초기화를 배달 내역 목록만 비우기로 분리 — 지도 동선·운행시간·거리·로그·보정 임시 데이터 유지",
   "updatedAt": "2027-01-02"
 }
