@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.44",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.44/changdal-track-v1.0.44.apk",
-  "sha256": "90846fa9e610b65631457649ed452b28f8d9af839c543224a0374d77497d19fe",
-  "notes": "교촌치킨 잠실1호점 누락 핫픽스 + 보정 기록·환경 헤더·진단 메모·크래시 기록",
+  "versionCode": 46,
+  "versionName": "1.0.45",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.45/changdal-track-v1.0.45.apk",
+  "sha256": "9d83c11be02ea87930c797409a45915a5d166c8b7c1d87e21d103bf59c2437a5",
+  "notes": "창달판 전송 거리(km) 축소 핫픽스 — 내역 탭과 같은 4.5m 정밀도 거리",
   "updatedAt": "2027-01-02"
 }
