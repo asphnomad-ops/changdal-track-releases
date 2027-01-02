@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.41",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.41/changdal-track-v1.0.41.apk",
-  "sha256": "9ddc2f27adbe144b687dec5cadf4133bcd41492669aa3e827f284f270b7c3e0a",
-  "notes": "쿠팡 내역 화면 멀티라인 접근성 노드 파싱 핫픽스(미확인→보정 1건) — 18건·81,872원 정상 수집",
+  "versionCode": 43,
+  "versionName": "1.0.42",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.42/changdal-track-v1.0.42.apk",
+  "sha256": "8c16bb6d6299b1dcef2decb8bf327abb55c39bac0a6cf70cc7e60ccfbdc2c0a6",
+  "notes": "쿠팡 숫자만 6자리 주문번호(015008) 누락 핫픽스 — 하노이의아침 신촌점 픽업·완료 4,670원 정상 감지",
   "updatedAt": "2027-01-02"
 }
