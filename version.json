@@ -1,8 +1,9 @@
 {
-  "versionCode": 46,
-  "versionName": "1.0.45",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.45/changdal-track-v1.0.45.apk",
-  "sha256": "9d83c11be02ea87930c797409a45915a5d166c8b7c1d87e21d103bf59c2437a5",
-  "notes": "창달판 전송 거리(km) 축소 핫픽스 — 내역 탭과 같은 4.5m 정밀도 거리",
+  "versionCode": 47,
+  "versionName": "1.0.46",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.46/changdal-track-v1.0.46.apk",
+  "size": 43679579,
+  "sha256": "ab764d077382e2ca315af62f41eacac904c45b6fd03e509601b65b352b626cee",
+  "notes": "지도 배달 번호 마커 표시·숨김 토글 — 기록잠금 옆 원형 핀 아이콘",
   "updatedAt": "2027-01-02"
 }
