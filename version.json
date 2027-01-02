@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.0.37",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.37/changdal-track-v1.0.37.apk",
-  "sha256": "f64a65935412c37cb556a87ff86e6ad35dfa1adbbd35201c2b6369de991ab2ba",
-  "notes": "쿠팡 연속 픽업 확정 지연 수정 — 밀어서 픽업 완료 직후 다음 주문의 픽업 카드가 뜨면 이전 주문의 픽업을 즉시 기록(스크롤·전체 배달목록·취소 확인 팝업에서는 확정하지 않음)",
+  "versionCode": 39,
+  "versionName": "1.0.38",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.38/changdal-track-v1.0.38.apk",
+  "sha256": "69db6367758bf9db398628522951469175194fd9e4bfba730164ebc39217764b",
+  "notes": "배쿠 건별 내역 자동 수집 + 1탭 보정 — 기록 중지 상태에서도 배민·쿠팡 내역 화면을 조용히 모아 내역 탭의 '보정 확인' 버튼으로 배달료 채움·수정·누락 건 추가를 한 번에 반영",
   "updatedAt": "2027-01-02"
 }
