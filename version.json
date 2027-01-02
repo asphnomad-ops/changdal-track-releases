@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.0.40",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.40/changdal-track-v1.0.40.apk",
-  "sha256": "3e374e321c5f9893448a727c00d32f5eea37746cfb7c02df908d6d72af47f5ca",
-  "notes": "로그 공유 .zip 첨부 전환(카카오톡 긴 텍스트 말풍선 수정) + 내역 탭 요약 카드 좌·우 2열 칼정렬·슬림 알약(일치 ✓·미확인·보정 N건·확인 X/Y·재확인 +N)",
+  "versionCode": 42,
+  "versionName": "1.0.41",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.41/changdal-track-v1.0.41.apk",
+  "sha256": "9ddc2f27adbe144b687dec5cadf4133bcd41492669aa3e827f284f270b7c3e0a",
+  "notes": "쿠팡 내역 화면 멀티라인 접근성 노드 파싱 핫픽스(미확인→보정 1건) — 18건·81,872원 정상 수집",
   "updatedAt": "2027-01-02"
 }
