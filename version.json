@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.39",
-  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.39/changdal-track-v1.0.39.apk",
-  "sha256": "8a79d18178af1fe8c93022657dada953a6fe21760e634fea7445e46201e70634",
-  "notes": "플랫폼별 보정 알약 분리(배민·쿠팡 각각 일치/보정/재확인/미확인) + 추가 운행 시 일치 자동 해제·재확인 (+N건)·마지막 스캔 시각 표시 + 로그 공유 .txt 첨부 수정·버튼 순서(공유 먼저)",
+  "versionCode": 41,
+  "versionName": "1.0.40",
+  "apkUrl": "https://github.com/asphnomad-ops/changdal-track-releases/releases/download/v1.0.40/changdal-track-v1.0.40.apk",
+  "sha256": "3e374e321c5f9893448a727c00d32f5eea37746cfb7c02df908d6d72af47f5ca",
+  "notes": "로그 공유 .zip 첨부 전환(카카오톡 긴 텍스트 말풍선 수정) + 내역 탭 요약 카드 좌·우 2열 칼정렬·슬림 알약(일치 ✓·미확인·보정 N건·확인 X/Y·재확인 +N)",
   "updatedAt": "2027-01-02"
 }
